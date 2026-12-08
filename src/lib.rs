@@ -438,3 +438,77 @@ pub fn textbox(title: &str, file: &str, _height: u16, _width: u16) -> Result<(),
     out.flush()?;
     Ok(())
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn wrap_short_text_single_line() {
+        // Arrange
+        let text = "hello world";
+        // Act
+        let lines = wrap(text, 80);
+        // Assert
+        assert_eq!(lines, vec!["hello world"]);
+    }
+
+    #[test]
+    fn wrap_breaks_at_word_boundaries() {
+        // Arrange
+        let text = "the quick brown fox";
+        // Act
+        let lines = wrap(text, 10);
+        // Assert
+        assert_eq!(lines, vec!["the quick", "brown fox"]);
+    }
+
+    #[test]
+    fn wrap_preserves_paragraphs() {
+        // Arrange
+        let text = "one\ntwo three";
+        // Act
+        let lines = wrap(text, 80);
+        // Assert
+        assert_eq!(lines, vec!["one", "two three"]);
+    }
+
+    #[test]
+    fn wrap_empty_paragraph_yields_empty_line() {
+        // Arrange
+        let text = "a\n\nb";
+        // Act
+        let lines = wrap(text, 80);
+        // Assert
+        assert_eq!(lines, vec!["a", "", "b"]);
+    }
+
+    #[test]
+    fn wrap_word_longer_than_width_gets_own_line() {
+        // Arrange
+        let text = "supercalifragilistic ok";
+        // Act
+        let lines = wrap(text, 5);
+        // Assert — long word is not split; it occupies its own line
+        assert_eq!(lines, vec!["supercalifragilistic", "ok"]);
+    }
+
+    #[test]
+    fn center_clamps_when_box_exceeds_terminal() {
+        // Arrange — box wider than screen
+        // Act
+        let (x, y) = center((10, 5), 70, 20);
+        // Assert — saturating_sub yields 0, no panic
+        assert_eq!((x, y), (0, 0));
+    }
+
+    #[test]
+    fn dialog_error_display_is_informative() {
+        // Arrange
+        let err = DialogError::NotTerminal;
+        // Act
+        let msg = err.to_string();
+        // Assert
+        assert!(msg.contains("terminal"));
+    }
+}
