@@ -1,0 +1,19 @@
+[package]
+name = "SigmaOS-dialog"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat"
+
+[lib]
+name = "sigmaos_dialog"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dialog"
+path = "src/main.rs"
+
+[dependencies]
+crossterm = "0.29"
+
+[workspace]

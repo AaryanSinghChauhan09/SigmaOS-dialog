@@ -1,0 +1,1 @@
+/home/aaryansinghchauhan/sigmaos-work/SigmaOS-dialog/target/debug/dialog: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-dialog/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-dialog/src/main.rs

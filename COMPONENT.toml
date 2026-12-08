@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-dialog"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat"
+upstream = []
+
+[contract]
+provides = ["dialog", "whiptail", "sigmaos-dialog"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "gauge/progressbox/calendar/prgbox"
