@@ -14,8 +14,6 @@ struct Opts {
     separate: bool,
     infobox: bool,
     tailbox: bool,
-    ascii: bool,
-    no_shadow: bool,
     args: Vec<String>,
 }
 
@@ -31,8 +29,6 @@ fn parse_args() -> Opts {
         separate: false,
         infobox: false,
         tailbox: false,
-        ascii: false,
-        no_shadow: false,
         args: Vec::new(),
     };
     let mut it = env::args().skip(1).peekable();
