@@ -10,9 +10,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Description:** Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat
 - **Implementation:** Rust crate — 2 source file(s), ~667 LOC
 - **Language:** rust · **Maturity:** Implemented
-- **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (2026-12-08)
-- **Working tree:** 1 uncommitted change(s)
+- **Tests:** no `tests/` dir · **CI workflows:** 2
+- **Last commit:** chore: add standard SigmaOS files to SigmaOS-dialog (2026-12-11)
+- **Working tree:** clean
 
 ## Connection status
 
