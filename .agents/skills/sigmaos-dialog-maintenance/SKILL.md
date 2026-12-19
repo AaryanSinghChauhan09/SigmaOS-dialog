@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dialog-maintenance
-description: Maintain SigmaOS-dialog (system): Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat
+description: "Maintain SigmaOS-dialog (system): Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat"
 ---
 
 # SigmaOS-dialog Maintenance & Parity Skill
