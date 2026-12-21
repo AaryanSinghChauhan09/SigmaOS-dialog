@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~667 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** docs(readme): generated component README from COMPONENT.toml (2026-12-20)
+- **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
