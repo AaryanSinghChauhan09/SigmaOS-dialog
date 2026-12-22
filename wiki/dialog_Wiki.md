@@ -6,7 +6,7 @@ Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv
 
 SigmaOS-dialog is a SigmaOS component. **Language:** rust · **Tier:** 3 · **Stability:** beta
 
-**Provides:** `dialog` `whiptail` `sigmaos-dialog`
+**Provides:** `dialog`, `whiptail`, `sigmaos-dialog`
 
 **Depends on:** (none)
 
