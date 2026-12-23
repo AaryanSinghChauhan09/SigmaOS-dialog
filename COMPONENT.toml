@@ -4,6 +4,7 @@ tier = 3
 stability = "beta"
 language = "rust"
 description = "Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
