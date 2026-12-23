@@ -3,7 +3,7 @@
 - **Description:** Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~667 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `dialog`, `whiptail`, `sigmaos-dialog`
 
 ## Next milestone
