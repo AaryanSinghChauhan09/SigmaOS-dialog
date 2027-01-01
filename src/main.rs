@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+#![deny(clippy::all)]
 //! dialog/whiptail — console dialog CLI.
 //!
 //! Usage (dialog style): dialog --title T --msgbox "text" H W
@@ -39,8 +41,12 @@ fn parse_args() -> Opts {
             "--infobox" => o.infobox = true,
             "--tailbox" => o.tailbox = true,
             "--ascii" | "--no-lines" | "--no_shadow" | "--shadow" | "--nocancel" => {}
+            "-V" | "--version" => {
+                println!("dialog {}", env!("CARGO_PKG_VERSION"));
+                std::process::exit(0);
+            }
             "-h" | "--help" => {
-                eprintln!("usage: dialog --title T --<widget> ARGS...\n       whiptail --<widget> ARGS... --title T");
+                println!("usage: dialog --title T --<widget> ARGS...\n       whiptail --<widget> ARGS... --title T");
                 std::process::exit(0);
             }
             _ => o.args.push(a),
