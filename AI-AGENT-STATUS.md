@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-dialog
 - **Description:** Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat
-- **Implementation:** Rust — 2 source file(s), ~667 LOC + 1 shell script(s), ~79 LOC
+- **Implementation:** Rust — 2 source file(s), ~667 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
 - **Working tree:** clean
 
 ## Connection status
