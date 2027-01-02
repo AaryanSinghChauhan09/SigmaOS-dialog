@@ -1,6 +1,7 @@
 ## SigmaOS-dialog
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-dialog — Development Plan
 - [dialog_Wiki](dialog_Wiki.md) — SigmaOS-dialog Component Wiki
 
 ## Fleet
