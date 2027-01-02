@@ -1,0 +1,1 @@
+**SigmaOS-dialog** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-dialog) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-dialog/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
